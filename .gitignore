@@ -21,6 +21,9 @@ out
 staging.env
 prod.env
 
+# E2E QA agent run state (regenerated each run, not part of the catalog)
+e2e/.manifest/
+
 # Supabase
 supabase/.branches
 supabase/.temp
